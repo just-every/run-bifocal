@@ -1,10 +1,8 @@
 {
-  "version": "0.1.5",
-  "publicReleaseNotes": "Bifocal can be set up without a mail provider: MAIL_PROVIDER=none turns off outbound email, email sign-in refuses plainly and the owner signs in through rer signin. The agent door adopts Base's current wiring: MCP discovery and initialization require a bearer credential, the paired Business pulls decisions from a signed relay, policy renewal is enforced, and detaching the Business ends its token access and held calls. RER CLI 0.2.144.",
-  "migrations": [
-    "0074_bifocal_agent_door_relay.sql"
-  ],
+  "version": "0.1.6",
+  "publicReleaseNotes": "Bifocal 0.1.6 takes Run Edit Run relay mail from the deploy env file. It pins rer 0.2.144.\n\nA sender from a Run Edit Run Business (`MAIL_PROVIDER=rer`, `MAIL_FROM`, `MAIL_RELAY_URL` and the private `MAIL_API_KEY`) goes into the private `--env-file` as it is and is bound to the Worker; before, `MAIL_RELAY_URL` was not bound, so sign-in mail failed after a deploy that looked healthy. Other providers are unchanged.\n\nThere are no migrations. A redeploy keeps the Worker's held key and sender. To move an existing Worker to the relay, run `rer deploy --env-file <file> --set-secret MAIL_PROVIDER,MAIL_FROM,MAIL_RELAY_URL,MAIL_API_KEY` once.",
+  "migrations": [],
   "breaking": false,
-  "agentUpdateInstructions": "Install the frozen dependencies with RER CLI 0.2.144. Apply the one migration added since 0.1.4 (0074_bifocal_agent_door_relay.sql) with the installation's normal update. MAIL_PROVIDER (default resend) and MAIL_FROM (default empty) are now public settings and MAIL_API_KEY is optional; an installation that sends with a provider key and sender keeps working. To run with mail off, set MAIL_PROVIDER=none explicitly; the owner then signs in with rer signin. Agent clients must send their bearer credential on discovery and initialization.",
-  "previousVersion": "0.1.4"
+  "agentUpdateInstructions": "Update Bifocal 0.1.5 in place with the pinned rer 0.2.144; there are no migrations and no data change. A Run Edit Run Business sender's settings go into the deploy env file unchanged.",
+  "previousVersion": "0.1.5"
 }

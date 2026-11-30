@@ -418,7 +418,7 @@
       "executable": false
     },
     "CHANGELOG.md": {
-      "sha256": "ac4aa17e6599d3babf52a824d663adeda2bf445ea2c234ac9e0aad0bb81fd598",
+      "sha256": "4fa25718abcf65b2beaa681fa68c6f026cc3a14fbb4161a7e0a9c88a9e7ebc3a",
       "executable": false
     },
     "CLAIMS.md": {
@@ -918,7 +918,7 @@
       "executable": false
     },
     "package.json": {
-      "sha256": "c1abfb190afcf4c35dd79847febd9b20823f4fe2f7121568ca38f297d41b5031",
+      "sha256": "889304d7c51910df8fd11a6d03fd0412db088add7c1591a7170a781a0a4bc2bb",
       "executable": false
     },
     "packaging.json": {
@@ -1305,8 +1305,12 @@
       "sha256": "f6f18a700bc97c14c996a28e5940996e33e6763c6b1c1289cacfad0f6bf189a9",
       "executable": false
     },
-    "RELEASE.json": {
+    "release-history/0.1.5.json": {
       "sha256": "351a141c4b02b43f79cbdf1c6bc12fe31c59e4f10c848c0117d5dc797a4d1d6f",
+      "executable": false
+    },
+    "RELEASE.json": {
+      "sha256": "f94c83beb18becd4d03e9641fbf5bcb12a4ecdd3a1af9a4481c9ec6d7f927b00",
       "executable": false
     },
     "rer-project.json": {
@@ -2090,7 +2094,7 @@
       "executable": false
     },
     "seed.json": {
-      "sha256": "b86434c3885c3dd5dc2bc12453bd0f4b2fa84824d7d282878f7816361f2a8422",
+      "sha256": "4195d99578f5a1a5e3eb3562b23224479c0d97c90b15d0ea4fb333cdc428018c",
       "executable": false
     },
     "src/app/docs.ts": {

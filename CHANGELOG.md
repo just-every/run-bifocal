@@ -1,5 +1,13 @@
 # Changes
 
+## 0.1.6
+
+Bifocal 0.1.6 takes Run Edit Run relay mail from the deploy env file. It pins rer 0.2.144.
+
+A sender from a Run Edit Run Business (`MAIL_PROVIDER=rer`, `MAIL_FROM`, `MAIL_RELAY_URL` and the private `MAIL_API_KEY`) goes into the private `--env-file` as it is and is bound to the Worker; before, `MAIL_RELAY_URL` was not bound, so sign-in mail failed after a deploy that looked healthy. Other providers are unchanged.
+
+There are no migrations. A redeploy keeps the Worker's held key and sender. To move an existing Worker to the relay, run `rer deploy --env-file <file> --set-secret MAIL_PROVIDER,MAIL_FROM,MAIL_RELAY_URL,MAIL_API_KEY` once.
+
 ## 0.1.5
 
 Bifocal can be set up by a company with no mail provider, and its agent door follows Base's current wiring. One migration is added (0074_bifocal_agent_door_relay.sql); the RER CLI pin is 0.2.144.
