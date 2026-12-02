@@ -1,5 +1,9 @@
 # Changes
 
+## 0.1.6 — 2026-12-02
+
+rer 0.2.175: setup finishes inside an agent sandbox that refuses ps
+
 ## 0.1.5
 
 Bifocal can be set up by a company with no mail provider, and its agent door follows Base's current wiring. One migration is added (0074_bifocal_agent_door_relay.sql); the RER CLI pin is 0.2.144.

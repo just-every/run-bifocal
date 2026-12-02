@@ -198,6 +198,7 @@ export default {
     "bs_logo",
     "bs_audit",
     "bs_assert",
+    "bs_retired",
     "bf_dashboard_reader_contexts",
     "bf_app_dashboard_contexts",
     "bf_app_activation",
