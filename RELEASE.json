@@ -5,6 +5,6 @@
     "0075_business_retired.sql"
   ],
   "breaking": false,
-  "agentUpdateInstructions": "Install the frozen dependencies with RER CLI 0.2.144. Apply the one migration added since 0.1.4 (0074_bifocal_agent_door_relay.sql) with the installation's normal update. MAIL_PROVIDER (default resend) and MAIL_FROM (default empty) are now public settings and MAIL_API_KEY is optional; an installation that sends with a provider key and sender keeps working. To run with mail off, set MAIL_PROVIDER=none explicitly; the owner then signs in with rer signin. Agent clients must send their bearer credential on discovery and initialization.",
+  "agentUpdateInstructions": "Install the frozen dependencies with rer 0.2.177. Use the normal installation upgrade to apply 0075_business_retired.sql. After an archive restore, send new invitations to staff who need access.",
   "previousVersion": "0.1.5"
 }
