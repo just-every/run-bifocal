@@ -1,10 +1,10 @@
 {
-  "version": "0.1.5",
-  "publicReleaseNotes": "Bifocal can be set up without a mail provider: MAIL_PROVIDER=none turns off outbound email, email sign-in refuses plainly and the owner signs in through rer signin. The agent door adopts Base's current wiring: MCP discovery and initialization require a bearer credential, the paired Business pulls decisions from a signed relay, policy renewal is enforced, and detaching the Business ends its token access and held calls. RER CLI 0.2.144.",
+  "version": "0.1.6",
+  "publicReleaseNotes": "rer 0.2.177: restore holds restored staff until admitted",
   "migrations": [
-    "0074_bifocal_agent_door_relay.sql"
+    "0075_business_retired.sql"
   ],
   "breaking": false,
   "agentUpdateInstructions": "Install the frozen dependencies with RER CLI 0.2.144. Apply the one migration added since 0.1.4 (0074_bifocal_agent_door_relay.sql) with the installation's normal update. MAIL_PROVIDER (default resend) and MAIL_FROM (default empty) are now public settings and MAIL_API_KEY is optional; an installation that sends with a provider key and sender keeps working. To run with mail off, set MAIL_PROVIDER=none explicitly; the owner then signs in with rer signin. Agent clients must send their bearer credential on discovery and initialization.",
-  "previousVersion": "0.1.4"
+  "previousVersion": "0.1.5"
 }

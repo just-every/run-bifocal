@@ -54,8 +54,8 @@ importers:
         specifier: 1.63.0
         version: 1.63.0
       '@runeditrun/rer':
-        specifier: 0.2.144
-        version: 0.2.144
+        specifier: 0.2.177
+        version: 0.2.177
       '@types/js-yaml':
         specifier: 4.0.9
         version: 4.0.9
@@ -665,8 +665,8 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
-  '@runeditrun/rer@0.2.144':
-    resolution: {integrity: sha512-R3sNAhtu/ftg2XSJPiYUYH2MPbGj4Kdy+UBVjsdjrJ4uE3bZfQWyByTukbXREZgYFQb94Egx2SSb6ADl3f2Q1A==}
+  '@runeditrun/rer@0.2.177':
+    resolution: {integrity: sha512-P95g3msuf7eqQeNg+EgjBI/iYCFFNxOl0XJii5o9cus0ea3pJOOiVCyhkVBNFzeyoXvZ4IGQyol9W8BREeJtUQ==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1806,7 +1806,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@runeditrun/rer@0.2.144': {}
+  '@runeditrun/rer@0.2.177': {}
 
   '@sindresorhus/is@7.2.0': {}
 
