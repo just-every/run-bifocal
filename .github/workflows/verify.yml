@@ -53,7 +53,8 @@ jobs:
     needs: plan
     if: ${{ needs.plan.outputs.skip != 'true' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: ${{ inputs.timeout || 12 }}
+    # The runtime shard includes Chromium setup, native journeys and hosted agent-door conformance.
+    timeout-minutes: ${{ inputs.timeout || (matrix.name == 'runtime' && 18 || 12) }}
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
