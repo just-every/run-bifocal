@@ -6114,7 +6114,7 @@
       "executable": false
     },
     "src/site/landing/Hero.tsx": {
-      "sha256": "fcbbb3df93991759fb5f095ab4c9a1b20443be36a18b4504ad8922afce24daf9",
+      "sha256": "ea71563f149336125098f3a6a51499e5b17314b014983dc1a34b2750dd94ec27",
       "executable": false
     },
     "src/site/landing/Landing.tsx": {
@@ -6158,7 +6158,7 @@
       "executable": false
     },
     "src/site/pages.tsx": {
-      "sha256": "e92e5c0d58db983e1f46773a78ef397281caf9af104ebda89358cf891a344f54",
+      "sha256": "256c4eac8c9eac5ea1584ce68866a06ff505f4645ad7689472b51ddc526309fc",
       "executable": false
     },
     "src/site/run.json": {
@@ -6218,7 +6218,7 @@
       "executable": false
     },
     "src/site/styles/sections/hero.css": {
-      "sha256": "4d9317a143dffa9cb8c8831134711d22a7dc279f015fc02ad8da99ccd26132a6",
+      "sha256": "c3397ee33217754f2fb2e52dd2f73aa93d34d7cc32a1ce4082c9dfc288460b02",
       "executable": false
     },
     "src/site/styles/sections/margin.css": {

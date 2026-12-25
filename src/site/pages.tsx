@@ -17,10 +17,10 @@ import run from './run.json'
 // Code cards get their Copy button only when script runs; without it the command is still there to select.
 const COPY = "document.querySelectorAll('.docs-copy').forEach(b=>{b.hidden=false;b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.closest('.docs-code').querySelector('code').textContent);b.textContent='Copied';setTimeout(()=>{b.textContent='Copy'},1600)}catch{}})})"
 
-// The homepage's title and description (the desk set none for Bifocal: the title names the product and its category,
-// the description is the hero's approved line).
+// The homepage's title and description: the title names the product and its category, the description says what works
+// today, as the hero's status line does.
 const TITLE = 'Bifocal · Free, open source business intelligence'
-const DESCRIPTION = 'Ask in plain English and get the chart, query, certified definition and rows from every database and app you run.'
+const DESCRIPTION = 'In development: open source business intelligence. Bifocal reads CSV and Excel files. It cannot connect to your databases or sync with your apps yet.'
 const SHARE = `${identity.runSite}/site/share.png`
 const FONTS = ['/fonts/mona-sans/mona-sans-latin-wght-normal.woff2', '/fonts/kaushan-script/kaushan-script-latin-400-normal.woff2']
 

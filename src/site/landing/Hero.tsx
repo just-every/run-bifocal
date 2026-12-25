@@ -13,6 +13,7 @@ export function Hero() {
   return <section className="home-hero" aria-labelledby="hero-title">
     <div className="hero-offer">
       <h1 id="hero-title" className="brush"><span className="line" style={{ textIndent: brushIndent('B') }}>Bifocal shows </span><span className="line line-2" style={{ textIndent: brushIndent('i') }}>its work.</span></h1>
+      <p className="in-development"><strong>In development.</strong> Bifocal reads CSV and Excel files. It cannot connect to your databases or sync with your apps yet.</p>
       <p className="hero-line">Ask in plain English and get the chart, query, certified definition and rows from every database and app you run.</p>
       <p className="hero-alt">100% free, open source alternative to <b>Power&nbsp;BI</b>, <b>Tableau</b> and <b>Looker</b></p>
       <Actions className="hero-actions" />
